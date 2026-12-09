@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.npz
+*.tmp.npz
+sol_*.json
+fukuoka_test_instances/
+.DS_Store
+.vscode/
+.idea/

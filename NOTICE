@@ -1,0 +1,12 @@
+MQ-Tensor-XL: INT8 Tensor Core Implicit Block-Wiedemann XL Solver over GF(31)
+Copyright 2026 borisenko09
+
+This product includes software developed by borisenko09
+(https://github.com/borisenko09/mq-tensor-xl).
+
+If you use, fork, redistribute, or build upon this software, its CUDA kernels,
+or its algorithmic techniques (including 5-bit sector-aligned IMMA packing,
+3-branch packed Block-Wiedemann, block-elimination clique F5 syzygy bucketing,
+ZERO-BW3 CPU root recovery, or Compact Out-of-Core 2-Prime CRT GPU NTT PM-Basis),
+you MUST retain this NOTICE file under Section 4(d) of the Apache License 2.0
+and provide attribution to the original repository and authors.

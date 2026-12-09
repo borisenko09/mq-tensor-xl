@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "MQ-Tensor-XL: INT8 Tensor Core Implicit Block-Wiedemann XL Solver over GF(31)"
+message: "If you use this software or its GPU/algebraic optimization techniques in research, benchmarks, or derivative solvers, please cite it using the metadata below."
+type: software
+authors:
+  - name: "borisenko09"
+repository-code: "https://github.com/borisenko09/mq-tensor-xl"
+url: "https://github.com/borisenko09/mq-tensor-xl"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-09"
+keywords:
+  - multivariate-cryptography
+  - mq-problem
+  - fukuoka-mq-challenge
+  - block-wiedemann
+  - xl-algorithm
+  - f5-algorithm
+  - cuda
+  - tensor-cores
+  - imma
+  - ntt
+  - pm-basis
+  - post-quantum-cryptography
+abstract: >-
+  A zero-dependency CUDA/Python INT8 Tensor Core Block-Wiedemann XL solver for
+  large multivariate quadratic (MQ) systems over GF(31) (Fukuoka MQ Challenge Type III),
+  combining 5-bit sector-aligned IMMA packing, 3-branch packed asymmetric Krylov iteration,
+  block-elimination clique F5 syzygy bucketing, ZERO-BW3 direct CPU root recovery, and
+  Compact Out-of-Core 2-Prime CRT GPU NTT PM-Basis.

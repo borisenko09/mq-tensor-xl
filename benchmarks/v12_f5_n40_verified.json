@@ -1,0 +1,101 @@
+{
+  "gpu": "NVIDIA L40S",
+  "cc": "8.9",
+  "n23_v12_f5": {
+    "total_s": 38.271,
+    "exact": true,
+    "backend": "imma80_3branch_f5",
+    "f5_active": true,
+    "f5_rows": 560592,
+    "pack_branches": 3,
+    "block_k_per_branch": 16,
+    "M_rows_per_branch": 112,
+    "N": 376740,
+    "S": 14950,
+    "T_iters": 27646,
+    "bw1_s": 4.171,
+    "bw2_s": 33.931,
+    "bw3_s": 0.02,
+    "bw1_gmac_per_s": 60389.0,
+    "per_branch": [
+      {
+        "tail": [
+          11
+        ],
+        "sum_k_deg": 376740,
+        "bw2_s": 17.022,
+        "bw3_s": 0.0,
+        "found": false
+      },
+      {
+        "tail": [
+          10
+        ],
+        "sum_k_deg": 376739,
+        "bw2_s": 16.909,
+        "bw3_s": 0.02,
+        "found": true
+      }
+    ]
+  },
+  "n30_v12_f5": {
+    "total_s": 334.51,
+    "exact": true,
+    "backend": "imma80_3branch_f5",
+    "f5_active": true,
+    "f5_rows": 2026384,
+    "pack_branches": 3,
+    "block_k_per_branch": 16,
+    "M_rows_per_branch": 112,
+    "N": 1623160,
+    "S": 40920,
+    "T_iters": 117989,
+    "bw1_s": 75.609,
+    "bw2_s": 258.256,
+    "bw3_s": 0.095,
+    "bw1_gmac_per_s": 85516.1,
+    "per_branch": [
+      {
+        "tail": [
+          19
+        ],
+        "sum_k_deg": 1623160,
+        "bw2_s": 88.937,
+        "bw3_s": 0.0,
+        "found": false
+      },
+      {
+        "tail": [
+          20
+        ],
+        "sum_k_deg": 1623160,
+        "bw2_s": 81.661,
+        "bw3_s": 0.0,
+        "found": false
+      },
+      {
+        "tail": [
+          18
+        ],
+        "sum_k_deg": 1623159,
+        "bw2_s": 87.659,
+        "bw3_s": 0.095,
+        "found": true
+      }
+    ]
+  },
+  "n40_v12_f5_live": {
+    "N": 53524680,
+    "S": 1086008,
+    "T2": 820,
+    "f5_total_rows": 68921120,
+    "n_passes": 2,
+    "n_launches_per_iter": 7,
+    "ms_per_iter": 36.846,
+    "eff_tmac_s": 92.81,
+    "T_tight": 3825240,
+    "bw1_h_per_branch": 13.05,
+    "speedup_vs_v9_pct": 13.24,
+    "speedup_vs_v8_pct": 25.17
+  }
+}
